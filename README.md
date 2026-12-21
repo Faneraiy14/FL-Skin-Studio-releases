@@ -2,6 +2,8 @@
 
 Редактор скінів Minecraft для Windows і Linux: 2D-розгортка + малювання прямо по 3D-моделі, шари, симетрія, Steve/Alex, імпорт/експорт PNG і Blockbench, завантаження скіна за ніком.
 
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
+
 Готові збірки — у розділі **[Releases](../../releases)**:
 
 - **Windows:** `FL-Skin-Studio-*-windows-setup.exe`
